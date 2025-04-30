@@ -162,6 +162,8 @@ local MT = {
 		escape_args = false,
 		-- Assert that exit code is 0 or throw and error
 		assert_zero = false,
+		-- proper pipes at the cost of access to mid pipe values after further calls have been chained from it.
+		proper_pipes = false,
 		-- a list of functions to run in order on the command before running it.
 		-- each one recieves the final command and is to return a string representing the new one
 		transforms = {},
